@@ -46,7 +46,7 @@ sandscale mcp                    # an MCP server for coding tools
 sandscale help
 ```
 
-Documentation: https://sandscale.dev/docs
+Documentation: https://docs.sandscale.dev
 
 ## Support and security
 
