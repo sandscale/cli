@@ -16,8 +16,9 @@ curl -fsSL https://sandscale.dev/install | sh -s -- --system  # installs to /usr
 ```
 
 The installer picks the binary for your OS and architecture, checks it against the release's `SHA256SUMS` and refuses to
-install on a mismatch. It never runs sudo and never edits your shell profile: when the folder is not writable it prints the
-one command to run.
+install on a mismatch. It runs sudo only with `--system`. When no folder on your PATH is writable it installs to `~/.sandscale/bin` and adds that
+folder to your shell's startup file once, without asking; pass `--no-modify-path` (or set `SANDSCALE_NO_MODIFY_PATH=1`) to
+leave your shell files alone and add the folder yourself.
 
 Homebrew (macOS and Linux):
 
